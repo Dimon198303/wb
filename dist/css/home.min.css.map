@@ -1,0 +1,1 @@
+{"version":3,"sources":["home.scss"],"names":[],"mappings":"AAAA;EACE;EACA;EACA;;AAOA;EACE;EACA;EACA","sourcesContent":[".hero {\n  position: relative;\n  top: 0;\n  width: 100%;\n  // .hero__container\n\n  &__container {}\n\n  // .hero__image\n\n  &__image {\n    width: 100%;\n    aspect-ratio: 1528/860;\n    object-fit: cover;\n  }\n}"],"file":"home.min.css"}
